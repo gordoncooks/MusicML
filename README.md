@@ -80,7 +80,7 @@ Used to practice:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/gordoncooks/MusicGenre-ML.git
+git clone https://github.com/gordoncooks/MusicML.git
 cd MusicGenre-ML
 ```
 
